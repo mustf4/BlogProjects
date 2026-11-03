@@ -1,0 +1,10 @@
+1. Peer hangs, pending read:              nothing after 15 s; the read is still waiting
+2. Peer hangs, pending read + keep-alive: nothing after 15 s; the read is still waiting
+3. Peer hangs, writing into it:           384 KB of writes succeeded, then a write blocked
+4. Peer hangs, application heartbeat:     connection lost: no data for 3 s after 3.5 s
+5. Peer resets the connection:            ConnectionReset after 0.2 ms
+6. Peer closes the connection cleanly:    read returned 0 (end of stream) after 0.2 ms
+7. Server down for 5 s, then back:        lost after 21 ms (The server closed the connection.), 3 failed attempts, reconnected 46 ms after the server returned
+8. Connect to an unreachable address:     TimedOut after 21.0 s
+9. Same, with a 3 s connect deadline:     our deadline ended it after 3.0 s
+10. 2,000 short connections:              1,969 client sockets in TIME_WAIT afterwards

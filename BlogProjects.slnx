@@ -1,0 +1,90 @@
+<Solution>
+  <Folder Name="/2024-10-17-behavioral-protection/">
+    <Project Path="2024-10-17-behavioral-protection/BehavioralProtection.Tests/BehavioralProtection.Tests.csproj" />
+    <Project Path="2024-10-17-behavioral-protection/BehavioralProtection/BehavioralProtection.csproj" />
+  </Folder>
+  <Folder Name="/2024-11-14-parent-process-chain/">
+    <Project Path="2024-11-14-parent-process-chain/ParentProcessChain.Tests/ParentProcessChain.Tests.csproj" />
+    <Project Path="2024-11-14-parent-process-chain/ParentProcessChain/ParentProcessChain.csproj" />
+  </Folder>
+  <Folder Name="/2024-12-12-pid-is-not-the-process/">
+    <Project Path="2024-12-12-pid-is-not-the-process/ProcessIdentity/ProcessIdentity.csproj" />
+  </Folder>
+  <Folder Name="/2025-01-16-securing-endpoint-agent-updates/">
+    <Project Path="2025-01-16-securing-endpoint-agent-updates/AgentUpdates/AgentUpdates.csproj" />
+  </Folder>
+  <Folder Name="/2025-02-13-telemetry-loss-on-windows/">
+    <Project Path="2025-02-13-telemetry-loss-on-windows/TelemetryHealth/TelemetryHealth.csproj" />
+  </Folder>
+  <Folder Name="/2025-03-13-powershell-is-not-malware/">
+    <Project Path="2025-03-13-powershell-is-not-malware/PowerShellTrust/PowerShellTrust.csproj" />
+  </Folder>
+  <Folder Name="/2025-04-17-valid-signature-is-not-safety/">
+    <Project Path="2025-04-17-valid-signature-is-not-safety/SignatureTrust/SignatureTrust.csproj" />
+  </Folder>
+  <Folder Name="/2025-05-15-fail-open-or-fail-closed/">
+    <Project Path="2025-05-15-fail-open-or-fail-closed/FailurePolicy/FailurePolicy.csproj" />
+  </Folder>
+  <Folder Name="/2025-06-12-securing-sqlite-in-endpoint-agents/">
+    <Project Path="2025-06-12-securing-sqlite-in-endpoint-agents/SecureLocalDatabase/SecureLocalDatabase.csproj" />
+  </Folder>
+  <Folder Name="/2025-07-17-detection-vs-execution-timing/">
+    <Project Path="2025-07-17-detection-vs-execution-timing/VerdictTiming/VerdictTiming.csproj" />
+  </Folder>
+  <Folder Name="/2025-08-14-ai-agents-execute-commands/">
+    <Project Path="2025-08-14-ai-agents-execute-commands/AgentAudit/AgentAudit.csproj" />
+  </Folder>
+  <Folder Name="/2025-09-11-endpoint-protection-offline/">
+    <Project Path="2025-09-11-endpoint-protection-offline/OfflineProtection/OfflineProtection.csproj" />
+  </Folder>
+  <Folder Name="/2025-10-16-hidden-memory-growth-dotnet/">
+    <Project Path="2025-10-16-hidden-memory-growth-dotnet/Bench/Bench.csproj" />
+    <Project Path="2025-10-16-hidden-memory-growth-dotnet/Soak/Soak.csproj" />
+  </Folder>
+  <Folder Name="/2025-11-13-handle-inheritance-process-creation/">
+    <Project Path="2025-11-13-handle-inheritance-process-creation/HandleDemo/HandleDemo.csproj" />
+  </Folder>
+  <Folder Name="/2025-12-11-engineering-context-for-ai-coding-agents/">
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/ArchitectureTests/ArchitectureTests.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/SolutionMap/SolutionMap.csproj" />
+  </Folder>
+  <Folder Name="/2025-12-11-engineering-context-for-ai-coding-agents/sample/">
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/src/Contoso.Inventory.Api/Contoso.Inventory.Api.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/src/Contoso.Inventory.Application/Contoso.Inventory.Application.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/src/Contoso.Inventory.Domain/Contoso.Inventory.Domain.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/src/Contoso.Inventory.Infrastructure/Contoso.Inventory.Infrastructure.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/src/Contoso.Inventory.Worker/Contoso.Inventory.Worker.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/tests/Contoso.Inventory.Api.Tests/Contoso.Inventory.Api.Tests.csproj" />
+    <Project Path="2025-12-11-engineering-context-for-ai-coding-agents/sample/tests/Contoso.Inventory.Domain.Tests/Contoso.Inventory.Domain.Tests.csproj" />
+  </Folder>
+  <Folder Name="/2026-01-15-hidden-disk-io-bottlenecks-dotnet/">
+    <Project Path="2026-01-15-hidden-disk-io-bottlenecks-dotnet/DiskBench/DiskBench.csproj" />
+  </Folder>
+  <Folder Name="/2026-02-12-windows-token-impersonation-risks/">
+    <Project Path="2026-02-12-windows-token-impersonation-risks/ImpersonationDemo/ImpersonationDemo.csproj" />
+  </Folder>
+  <Folder Name="/2026-03-12-verifying-large-ai-refactors/">
+  </Folder>
+  <Folder Name="/2026-03-12-verifying-large-ai-refactors/sample-repo/">
+    <Project Path="2026-03-12-verifying-large-ai-refactors/sample-repo/bench/Contoso.Benchmarks/Contoso.Benchmarks.csproj" />
+    <Project Path="2026-03-12-verifying-large-ai-refactors/sample-repo/src/Contoso.Pricing/Contoso.Pricing.csproj" />
+    <Project Path="2026-03-12-verifying-large-ai-refactors/sample-repo/tools/BenchCompare/BenchCompare.csproj" />
+  </Folder>
+  <Folder Name="/2026-04-16-queue-backpressure-fair-scheduling/">
+    <Project Path="2026-04-16-queue-backpressure-fair-scheduling/QueueBench/QueueBench.csproj" />
+  </Folder>
+  <Folder Name="/2026-05-14-unintended-dll-loading-windows/">
+    <Project Path="2026-05-14-unintended-dll-loading-windows/LoaderDemo/LoaderDemo.csproj" />
+  </Folder>
+  <Folder Name="/2026-06-11-ai-assisted-crash-dump-workflow/">
+    <Project Path="2026-06-11-ai-assisted-crash-dump-workflow/CrashingWorker/CrashingWorker.csproj" />
+    <Project Path="2026-06-11-ai-assisted-crash-dump-workflow/EvidenceCollector/EvidenceCollector.csproj" />
+    <Project Path="2026-06-11-ai-assisted-crash-dump-workflow/PriceImporterFix/PriceImporterFix.csproj" />
+  </Folder>
+  <Folder Name="/2026-07-16-when-dns-lies/">
+    <Project Path="2026-07-16-when-dns-lies/DnsProbe/DnsProbe.csproj" />
+  </Folder>
+  <Folder Name="/2026-08-13-when-the-socket-breaks/">
+    <Project Path="2026-08-13-when-the-socket-breaks/SocketLab/SocketLab.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,16 @@
+queue|offered/s|accepted|rejected|dropped|completed/s|within deadline/s|p50 ms|p99 ms|max queued|live MB at end
+ConcurrentQueue, unbounded|24000|239661|0|0|16008|897|1713|3392|81319|87
+BlockingCollection, capacity 1000|24000|159406|0|0|15941|882|1717|3387|1000|4
+Channel, capacity 1000, Wait|24000|159334|0|0|15933|867|1720|3390|1000|4
+Channel, capacity 1000, DropOldest|24000|239668|0|79644|16002|16002|45|47|1000|4
+Channel, capacity 1000, reject when full|24000|160149|79609|0|16015|16015|66|68|1000|4
+Channel, capacity 10000, reject when full|24000|168850|70934|0|16059|884|631|634|10000|15
+Channel, capacity 10000, reject when full, skip expired|24000|239778|0|0|16060|16016|200|200|4793|8
+
+queue|tenant|share|offered/s|rejected %|p50 ms|p99 ms
+Channel, capacity 1000, reject when full|A|80%|15360|16.6|64|66
+Channel, capacity 1000, reject when full|B|10%|1920|16.2|64|66
+Channel, capacity 1000, reject when full|C|10%|1920|16.4|64|66
+Round-robin per tenant, capacity 300 each, reject when full|A|80%|15360|21.1|29|31
+Round-robin per tenant, capacity 300 each, reject when full|B|10%|1920|0.0|11|17
+Round-robin per tenant, capacity 300 each, reject when full|C|10%|1920|0.0|11|17

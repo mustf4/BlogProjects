@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup><TargetFramework>net9.0</TargetFramework></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Contoso.Inventory.Application\Contoso.Inventory.Application.csproj" />
+    <ProjectReference Include="..\Contoso.Inventory.Infrastructure\Contoso.Inventory.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

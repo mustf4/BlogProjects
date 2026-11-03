@@ -1,0 +1,58 @@
+name: Refactoring gates
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  correctness:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - name: Build, analyzers as errors
+        run: dotnet build -c Release -warnaserror -p:ContinuousIntegrationBuild=true
+      - name: Formatting
+        run: dotnet format --verify-no-changes --no-restore
+      - name: Tests
+        run: dotnet test -c Release --no-build
+
+  compatibility:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - name: Public API and mechanical-change check
+        shell: pwsh
+        run: |
+          $mechanical = '${{ contains(github.event.pull_request.labels.*.name, 'mechanical') }}' -eq 'true'
+          ./scripts/refactor-gates.ps1 -BaseRef origin/${{ github.base_ref }} `
+            -Projects src/Contoso.Pricing/Contoso.Pricing.csproj `
+            -RequireIdenticalAssemblies:$mechanical
+
+  performance:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - name: Benchmarks, base and head on the same machine
+        shell: pwsh
+        run: |
+          git worktree add --detach ../base origin/${{ github.base_ref }}
+          dotnet run -c Release --project ../base/bench/Contoso.Benchmarks -- --filter '*' --exporters json --artifacts ../perf/base
+          dotnet run -c Release --project bench/Contoso.Benchmarks -- --filter '*' --exporters json --artifacts ../perf/head
+      - name: Compare
+        run: dotnet run -c Release --project tools/BenchCompare -- ../perf/base ../perf/head 10

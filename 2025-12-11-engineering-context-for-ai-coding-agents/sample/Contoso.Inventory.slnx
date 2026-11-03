@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Contoso.Inventory.Api/Contoso.Inventory.Api.csproj" />
+    <Project Path="src/Contoso.Inventory.Application/Contoso.Inventory.Application.csproj" />
+    <Project Path="src/Contoso.Inventory.Domain/Contoso.Inventory.Domain.csproj" />
+    <Project Path="src/Contoso.Inventory.Infrastructure/Contoso.Inventory.Infrastructure.csproj" />
+    <Project Path="src/Contoso.Inventory.Worker/Contoso.Inventory.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Contoso.Inventory.Api.Tests/Contoso.Inventory.Api.Tests.csproj" />
+    <Project Path="tests/Contoso.Inventory.Domain.Tests/Contoso.Inventory.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
