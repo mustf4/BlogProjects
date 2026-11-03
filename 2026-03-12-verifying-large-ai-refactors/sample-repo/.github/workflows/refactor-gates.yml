@@ -52,7 +52,10 @@ jobs:
         shell: pwsh
         run: |
           git worktree add --detach ../base origin/${{ github.base_ref }}
-          dotnet run -c Release --project ../base/bench/Contoso.Benchmarks -- --filter '*' --exporters json --artifacts ../perf/base
+          # BenchmarkDotNet rebuilds the project it finds under the current folder, so each side runs from its own.
+          Push-Location ../base
+          dotnet run -c Release --project bench/Contoso.Benchmarks -- --filter '*' --exporters json --artifacts ../perf/base
+          Pop-Location
           dotnet run -c Release --project bench/Contoso.Benchmarks -- --filter '*' --exporters json --artifacts ../perf/head
       - name: Compare
         run: dotnet run -c Release --project tools/BenchCompare -- ../perf/base ../perf/head 10
