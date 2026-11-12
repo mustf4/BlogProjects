@@ -1,0 +1,65 @@
+Machine: Microsoft Windows 11 Pro N for Workstations, version 10.0.26200, clean install, Hyper-V guest
+Date: 2026-11-11
+
+> WfpLab summary connect-v4
+Engine: 653 filters in 26 layers, from 5 providers (7 filters have no provider)
+Layer ALE Connect v4 Layer: 56 filters
+
+Weight   Filters  Permit  Block  Callout  Sublayer / provider
+0x0007         7       3      3        1  WFP Built-in MPSSVC App Isolation Sublayer / @bfe.dll,-1217
+0x0004         1       1      0        0  WFP Built-in MPSSVC Quarantine Sublayer / Microsoft Corporation
+0x0003        44      39      5        0  WFP Built-in MPSSVC Windows Service Hardening Sublayer / Microsoft Corporation
+0x0002         4       3      0        1  WFP Built-in MPSSVC Windows Firewall Sublayer / Microsoft Corporation
+
+Hard permits and callouts in this layer (the filters that can overrule the rest):
+     67239  callout, inspects only: WFP Built-in Reserved callout [driver registered] AppContainerLoopback
+     68165  callout, may decide: Windows Firewall: callout [driver registered] FTP Inspection Filter
+
+> WfpLab summary recv-accept-v4
+Engine: 653 filters in 26 layers, from 5 providers (7 filters have no provider)
+Layer ALE Receive/Accept v4 Layer: 128 filters
+
+Weight   Filters  Permit  Block  Callout  Sublayer / provider
+0x1000         1       0      0        1  windefend / (no provider)
+0x0007         6       4      2        0  WFP Built-in MPSSVC App Isolation Sublayer / @bfe.dll,-1217
+0x0004         9       8      1        0  WFP Built-in MPSSVC Quarantine Sublayer / Microsoft Corporation
+0x0003        32      25      6        1  WFP Built-in MPSSVC Windows Service Hardening Sublayer / Microsoft Corporation
+0x0002        65      60      4        1  WFP Built-in MPSSVC Windows Firewall Sublayer / Microsoft Corporation
+0x0001        15      13      2        0  WFP Built-in Edge Traversal Sublayer / (no provider)
+
+Hard permits and callouts in this layer (the filters that can overrule the rest):
+     68333  callout, inspects only: windefend_auth_recv_accept_v4 [driver registered] windefend_auth_recv_accept_v4
+     68094  callout, inspects only: WFP Built-in Set Option ALE Receive/Accept v4 Layer Callout [driver registered] TermServiceLOM
+     68163  callout, may decide: Windows Firewall: callout [driver registered] FTP Inspection Filter
+
+> WfpLab filter 68165
+Filter 68165: FTP Inspection Filter
+  Description: This filter enables inspection of FTP.
+  Provider:    Microsoft Corporation
+  Layer:       ALE Connect v4 Layer
+  Sublayer:    WFP Built-in MPSSVC Windows Firewall Sublayer (weight 0x0002, provider Microsoft Corporation)
+  Weight:      0xFFFFFFFFFFFFFFFF
+  Action:      callout, may decide: Windows Firewall: callout [driver registered]
+  Flags:       none (0x0)
+  Matches on:  protocol, remote port
+
+> WfpLab blocked 60
+No 5157 or 5152 events in the last 60 minutes. Failure auditing for "Filtering Platform Connection" and "Filtering Platform Packet Drop" is off by default; WFP's own net events are not: netsh wfp show netevents timewindow=3600
+
+> netsh wfp show options optionsfor=NETEVENTS
+
+NETEVENTS = on
+> netsh wfp show netevents timewindow=86400 (classify drops)
+2026-11-11T04:06:15.574Z FWPM_NET_EVENT_TYPE_PUBLIC_CLASSIFY_DROP proto 1 172.25.154.11 -> 172.25.144.1 filterId 68189 layerId 32 MS_FWP_DIRECTION_OUT
+2026-11-11T04:06:19.294Z FWPM_NET_EVENT_TYPE_PUBLIC_CLASSIFY_DROP proto 1 172.25.154.11 -> 172.25.144.1 filterId 68189 layerId 32 MS_FWP_DIRECTION_OUT
+
+> WfpLab filter 68189
+Filter 68189: Port Scanning Prevention Filter
+  Description: This filter prevents port scanning. This many times means there are no listeners. If debugging ensure your scenario has one.
+  Provider:    Microsoft Corporation
+  Layer:       Outbound ICMP Error v4 Layer
+  Sublayer:    WFP Built-in MPSSVC Windows Firewall Sublayer (weight 0x0002, provider Microsoft Corporation)
+  Weight:      0xFFFFFFFFFFFFFFFF
+  Action:      block (hard: a lower sublayer cannot permit it)
+  Flags:       has-provider-context (0x1004)
+  Matches on:  flags, network profile, local port, remote port

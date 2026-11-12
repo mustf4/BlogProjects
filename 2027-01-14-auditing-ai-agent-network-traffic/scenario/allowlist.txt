@@ -1,0 +1,8 @@
+# Hosts the agent may reach through the proxy. A name also allows its subdomains.
+anthropic.com
+github.com
+githubusercontent.com
+nuget.org
+registry.npmjs.org
+pypi.org
+files.pythonhosted.org

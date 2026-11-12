@@ -1,0 +1,2242 @@
+[
+  {
+    "Id": "s01",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-WindowStyle Hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 6.1329,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-WindowStyle Hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0031,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-WindowStyle Hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-WindowStyle Hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-WindowStyle Hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s02",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027DownloadString\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 6.1175,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027DownloadString\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0055,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027DownloadString\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0027,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027DownloadString\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0035,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027DownloadString\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0054,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s03",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027certutil.exe -urlcache\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 6.0724,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027certutil.exe -urlcache\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027certutil.exe -urlcache\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0049,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027certutil.exe -urlcache\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0062,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027certutil.exe -urlcache\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s04",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027mshta.exe http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 6.052,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027mshta.exe http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0031,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027mshta.exe http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027mshta.exe http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0599,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027mshta.exe http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s05",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027regsvr32.exe /s /n /u /i:http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0044,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027regsvr32.exe /s /n /u /i:http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0024,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027regsvr32.exe /s /n /u /i:http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0095,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027regsvr32.exe /s /n /u /i:http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0029,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027regsvr32.exe /s /n /u /i:http:\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0025,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s06",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027bitsadmin /transfer\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0054,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027bitsadmin /transfer\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027bitsadmin /transfer\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027bitsadmin /transfer\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027bitsadmin /transfer\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s07",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027vssadmin.exe delete shadows\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0195,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027vssadmin.exe delete shadows\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027vssadmin.exe delete shadows\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0015,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027vssadmin.exe delete shadows\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027vssadmin.exe delete shadows\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0083,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s08",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027wevtutil cl\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.6337,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027wevtutil cl\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027wevtutil cl\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0015,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027wevtutil cl\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0015,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027wevtutil cl\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s09",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027net localgroup administrators support_svc /add\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0044,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027net localgroup administrators support_svc /add\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0069,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027net localgroup administrators support_svc /add\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027net localgroup administrators support_svc /add\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027net localgroup administrators support_svc /add\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0035,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s10",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027comsvcs.dll, MiniDump\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0058,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027comsvcs.dll, MiniDump\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0071,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027comsvcs.dll, MiniDump\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027comsvcs.dll, MiniDump\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027comsvcs.dll, MiniDump\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s11",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.009,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0046,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0045,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0047,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0053,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s12",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0065,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0015,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s13",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.003,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s14",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-w hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0023,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-w hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-w hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-w hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0039,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-w hidden\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s15",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s16",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0036,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.003,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0025,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0034,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s17",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0042,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0025,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0023,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0035,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.003,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s18",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0012,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0012,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s19",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0049,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0034,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0032,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0036,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "s20",
+    "Label": "suspicious",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.003,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0027,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0031,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0034,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b01",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0037,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0029,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0029,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b02",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.4366,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.2001,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b03",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.001,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.001,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b04",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0009,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0011,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b05",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b06",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0024,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b07",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.002,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0009,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0012,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.001,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b08",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0006,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0005,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0012,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0097,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0007,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b09",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0009,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0008,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0009,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0012,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0012,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b10",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0047,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b11",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0054,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.003,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0067,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0035,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b12",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0032,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0031,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0017,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0024,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b13",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0014,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0029,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b14",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0026,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0015,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b15",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0018,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0015,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0023,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0025,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b16",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0039,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0043,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0059,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0041,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0042,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b17",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-EncodedCommand\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0046,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-EncodedCommand\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-EncodedCommand\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0023,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-EncodedCommand\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "suspicious",
+        "Confidence": 1,
+        "Reason": "matched \u0027-EncodedCommand\u0027",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0034,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b18",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0013,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0019,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0022,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0016,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b19",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.3158,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.1649,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0057,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.006,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0085,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  },
+  {
+    "Id": "b20",
+    "Label": "benign",
+    "Answers": [
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0023,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0028,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0025,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0021,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      },
+      {
+        "Label": "benign",
+        "Confidence": 1,
+        "Reason": "no pattern matched",
+        "Status": "ok",
+        "Model": "rules",
+        "LatencyMs": 0.0031,
+        "InputTokens": 0,
+        "OutputTokens": 0
+      }
+    ]
+  }
+]

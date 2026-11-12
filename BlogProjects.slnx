@@ -87,4 +87,13 @@
   <Folder Name="/2026-08-13-when-the-socket-breaks/">
     <Project Path="2026-08-13-when-the-socket-breaks/SocketLab/SocketLab.csproj" />
   </Folder>
+  <Folder Name="/2026-09-18-who-blocked-that-connection/">
+    <Project Path="2026-12-10-who-blocked-that-connection/WfpLab/WfpLab.csproj" />
+  </Folder>
+  <Folder Name="/2026-10-10-auditing-ai-agent-network-traffic/">
+    <Project Path="2027-01-14-auditing-ai-agent-network-traffic/AgentEgress/AgentEgress.csproj" />
+  </Folder>
+  <Folder Name="/2026-11-11-measuring-an-llm-classifier/">
+    <Project Path="2027-02-11-measuring-an-llm-classifier/ClassifierEval/ClassifierEval.csproj" />
+  </Folder>
 </Solution>

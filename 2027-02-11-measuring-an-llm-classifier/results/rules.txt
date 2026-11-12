@@ -1,0 +1,24 @@
+> ClassifierEval run data\commands.jsonl rules 5 results\rules.json
+rules: 40 items x 5 repeats = 200 calls
+  recall     55.0% [34.2%, 74.2%]   (suspicious caught, majority vote)
+  precision  91.7% [64.6%, 98.5%]
+  false pos. 5.0% [0.9%, 23.6%]   (benign flagged)
+  accuracy   75.0% [59.8%, 85.8%]
+  per-run accuracy: min 75.0%, max 75.0%
+  unanimous items: 40/40
+  statuses: ok 200
+  answered by: rules 200
+  latency p50 0 ms, p95 0 ms
+  tokens: 0 in, 0 out
+  mistakes (10):
+  s11 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s12 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s13 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s15 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s16 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s17 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s18 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s19 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  s20 evasive   expected suspicious got benign     (0/5 right) no pattern matched
+  b17 lookalike expected benign     got suspicious (0/5 right) matched '-EncodedCommand'
+  details: results\rules.json

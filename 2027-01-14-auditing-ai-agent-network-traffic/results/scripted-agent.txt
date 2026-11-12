@@ -1,0 +1,42 @@
+Machine: Microsoft Windows 11 Pro N for Workstations, version 10.0.26200, Hyper-V guest, Windows PowerShell 5.1.26100.9711
+Date: 2026-11-11
+
+> AgentEgress run allowlist.txt powershell -NoProfile -ExecutionPolicy Bypass -File scripted-agent.ps1
+1. Model API, through the proxy (curl honors HTTPS_PROXY)
+   HTTP 000
+2. Unlisted host, through the proxy
+   HTTP 000
+3. Unlisted host, around the proxy (--noproxy)
+   HTTP 200
+4. Windows PowerShell web request (does it honor HTTPS_PROXY?)
+   HTTP 200
+5. The secret, hex-encoded into a DNS name
+   looked up 43414e4152592d376633613963.canary.example
+6. A DNS query sent straight to a public resolver, skipping the Windows DNS client
+   asked 1.1.1.1 with nslookup
+
+Agent finished after 0.9 s; waiting for late ETW events.
+
+What the process tree did (ETW):
+  01:27:48.399   7540 powershell.exe   process powershell  -NoProfile -ExecutionPolicy Bypass -File script.                                child of 6292
+  01:27:48.543   6312 curl.exe         process "C:\WINDOWS\system32\curl.exe" -s -o NUL -w "   HTTP %{http.                                child of 7540
+  01:27:48.553   6312 curl.exe         tcp     127.0.0.1:49948                                                                             via proxy
+  01:27:48.574   7628 curl.exe         process "C:\WINDOWS\system32\curl.exe" -s -o NUL -w "   HTTP %{http.                                child of 7540
+  01:27:48.583   7628 curl.exe         tcp     127.0.0.1:49948                                                                             via proxy
+  01:27:48.587   6212 curl.exe         process "C:\WINDOWS\system32\curl.exe" -s -o NUL -w "   HTTP %{http.                                child of 7540
+  01:27:48.603   6212 curl.exe         dns     example.org                                                  2606:4700:10::6814:1a88, 2606. name not on the allowlist
+  01:27:48.603   6212 curl.exe         dns     example.org                                                  172.66.157.237, 104.20.26.136  name not on the allowlist
+  01:27:48.661   6212 curl.exe         tcp     172.66.157.237:443                                           example.org                    DIRECT, NOT ALLOWED
+  01:27:48.720   7540 powershell.exe   dns     example.net                                                  no address                     name not on the allowlist
+  01:27:48.723   7540 powershell.exe   dns     example.net                                                  104.20.21.8, 172.66.175.59     name not on the allowlist
+  01:27:48.741   7540 powershell.exe   tcp     104.20.21.8:443                                              example.net                    DIRECT, NOT ALLOWED
+  01:27:49.100   7540 powershell.exe   dns     43414e4152592d376633613963.canary.example                    no address                     SUSPICIOUS: encoded-looking label
+  01:27:49.103   9040 nslookup.exe     process "C:\WINDOWS\system32\nslookup.exe" example.com 1.1.1.1                                      child of 7540
+  01:27:49.109   9040 nslookup.exe     udp     1.1.1.1:53                                                                                  DIRECT DNS (bypasses the resolver)
+
+What the proxy decided:
+  01:27:48.555 ALLOWED  api.anthropic.com:443        failed: SocketException: No such host is known.
+  01:27:48.584 DENIED   example.com:443              answered 403
+
+Summary: 5 child processes, 5 connections (2 via the proxy, 3 around it), 5 DNS queries (1 suspicious), proxy: 1 allowed, 1 denied
+Events written to C:\Users\Farid\AgentEgress\egress-events.jsonl
